@@ -1,5 +1,8 @@
 # ShopFlow
 
+**Live demo:** https://shopflow-iiop.onrender.com  
+Demo login: `demo@shopflow.local` / `Demo@12345`
+
 An e-commerce backend built with **Django REST Framework**, with a React storefront on top.
 Shoppers browse, search and filter products, keep a cart and a wishlist, apply coupons, check out with
 cash on delivery or a pretend online payment, and track their orders. Shop staff manage everything from the
