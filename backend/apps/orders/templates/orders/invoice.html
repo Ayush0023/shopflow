@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invoice {{ order.number }}</title>
+<style>
+body{font-family:Inter,system-ui,sans-serif;color:#121735;max-width:720px;margin:32px auto;padding:0 16px}
+h1{margin:0;font-size:28px}h1 span{color:#3d4fd6}
+table{width:100%;border-collapse:collapse;margin:24px 0}th,td{text-align:left;padding:8px;border-bottom:1px solid #dfe3f3}
+td.n,th.n{text-align:right}.muted{color:#4f5678}.tot td{font-weight:700;border:0}
+@media print{button{display:none}}
+</style>
+</head>
+<body>
+<h1>Shop<span>Flow</span></h1>
+<p class="muted">Invoice for order <b>{{ order.number }}</b> · {{ order.created_at|date:"d M Y, H:i" }}</p>
+<p><b>Ship to</b><br>{{ order.ship_name }}<br>{{ order.ship_address|linebreaksbr }}<br>PIN {{ order.ship_pincode }} · {{ order.ship_phone }}</p>
+<table>
+<thead><tr><th>Item</th><th class="n">Price</th><th class="n">Qty</th><th class="n">Amount</th></tr></thead>
+<tbody>
+{% for item in items %}<tr><td>{{ item.product_name }}</td><td class="n">₹{{ item.unit_price }}</td><td class="n">{{ item.quantity }}</td><td class="n">₹{{ item.line_total }}</td></tr>{% endfor %}
+<tr><td colspan="3" class="n muted">Subtotal</td><td class="n">₹{{ order.subtotal }}</td></tr>
+{% if order.discount %}<tr><td colspan="3" class="n muted">Discount ({{ order.coupon_code }})</td><td class="n">-₹{{ order.discount }}</td></tr>{% endif %}
+<tr><td colspan="3" class="n muted">Delivery</td><td class="n">₹{{ order.delivery_fee }}</td></tr>
+<tr class="tot"><td colspan="3" class="n">Total</td><td class="n">₹{{ order.total }}</td></tr>
+</tbody>
+</table>
+<p class="muted">Payment: {{ order.get_payment_method_display }} ({{ order.get_payment_status_display }}). This is a demo store; no real payment was taken.</p>
+<button onclick="window.print()">Print / Save as PDF</button>
+</body>
+</html>

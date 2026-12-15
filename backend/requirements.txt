@@ -1,0 +1,13 @@
+Django>=5.2,<6.0
+djangorestframework>=3.16
+djangorestframework-simplejwt>=5.5
+django-filter>=25.1
+django-cors-headers>=4.7
+django-redis>=6.0
+drf-spectacular>=0.28
+celery>=5.5
+redis>=6.0
+pillow>=11.0
+whitenoise>=6.9
+gunicorn>=23.0
+psycopg[binary]>=3.2

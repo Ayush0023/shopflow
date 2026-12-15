@@ -1,0 +1,10 @@
+**/node_modules
+**/__pycache__
+**/.venv
+**/.env
+**/db.sqlite3
+frontend/dist
+frontend/dist-demo
+backend/staticfiles
+backend/media
+.pytest_cache

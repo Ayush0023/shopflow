@@ -1,0 +1,1245 @@
+{
+ "settings": {
+  "free_delivery_above": 999,
+  "delivery_fee": 49,
+  "max_qty": 10,
+  "low_stock": 5
+ },
+ "categories": [
+  {
+   "id": 5,
+   "name": "Accessories",
+   "slug": "accessories",
+   "description": "Chargers, cables and desk gear",
+   "icon": "plug",
+   "product_count": 4
+  },
+  {
+   "id": 1,
+   "name": "Audio",
+   "slug": "audio",
+   "description": "Headphones, earbuds and speakers",
+   "icon": "audio",
+   "product_count": 4
+  },
+  {
+   "id": 3,
+   "name": "Bags",
+   "slug": "bags",
+   "description": "Backpacks, laptop bags and travel gear",
+   "icon": "bag",
+   "product_count": 3
+  },
+  {
+   "id": 6,
+   "name": "Books",
+   "slug": "books",
+   "description": "Programming and self-help books",
+   "icon": "book",
+   "product_count": 4
+  },
+  {
+   "id": 4,
+   "name": "Home & Kitchen",
+   "slug": "home-kitchen",
+   "description": "Useful things for everyday living",
+   "icon": "home",
+   "product_count": 4
+  },
+  {
+   "id": 2,
+   "name": "Wearables",
+   "slug": "wearables",
+   "description": "Smartwatches and fitness bands",
+   "icon": "watch",
+   "product_count": 3
+  }
+ ],
+ "products": [
+  {
+   "id": 22,
+   "name": "Atomic Habits",
+   "slug": "penguin-atomic-habits",
+   "brand": "Penguin",
+   "price": "499.00",
+   "mrp": "799.00",
+   "discount_percent": 38,
+   "stock": 55,
+   "in_stock": true,
+   "category": "books",
+   "category_name": "Books",
+   "category_icon": "book",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 4.7,
+   "review_count": 3,
+   "description": "Tiny changes, remarkable results.",
+   "created_at": "2026-12-15T19:41:39.910289+05:30",
+   "reviews": [
+    {
+     "id": 3,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.919215+05:30"
+    },
+    {
+     "id": 2,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.918575+05:30"
+    },
+    {
+     "id": 1,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.917617+05:30"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Designing Data-Intensive Applications",
+   "slug": "oreilly-designing-data-intensive-applications",
+   "brand": "O'Reilly",
+   "price": "1599.00",
+   "mrp": "1999.00",
+   "discount_percent": 20,
+   "stock": 18,
+   "in_stock": true,
+   "category": "books",
+   "category_name": "Books",
+   "category_icon": "book",
+   "image": null,
+   "is_featured": true,
+   "avg_rating": 4.0,
+   "review_count": 1,
+   "description": "The big ideas behind reliable, scalable and maintainable systems.",
+   "created_at": "2026-12-15T19:41:39.909303+05:30",
+   "reviews": [
+    {
+     "id": 4,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.919784+05:30"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Clean Code",
+   "slug": "pearson-clean-code",
+   "brand": "Pearson",
+   "price": "649.00",
+   "mrp": "899.00",
+   "discount_percent": 28,
+   "stock": 30,
+   "in_stock": true,
+   "category": "books",
+   "category_name": "Books",
+   "category_icon": "book",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 4.0,
+   "review_count": 1,
+   "description": "A handbook of agile software craftsmanship.",
+   "created_at": "2026-12-15T19:41:39.908394+05:30",
+   "reviews": [
+    {
+     "id": 5,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.920357+05:30"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Python Crash Course",
+   "slug": "no-starch-python-crash-course",
+   "brand": "No Starch",
+   "price": "899.00",
+   "mrp": "1199.00",
+   "discount_percent": 25,
+   "stock": 40,
+   "in_stock": true,
+   "category": "books",
+   "category_name": "Books",
+   "category_icon": "book",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 3.0,
+   "review_count": 1,
+   "description": "Hands-on, project-based introduction to Python programming.",
+   "created_at": "2026-12-15T19:41:39.907457+05:30",
+   "reviews": [
+    {
+     "id": 6,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.921135+05:30"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Mech Keyboard TKL",
+   "slug": "keystone-mech-keyboard-tkl",
+   "brand": "Keystone",
+   "price": "2999.00",
+   "mrp": "4499.00",
+   "discount_percent": 33,
+   "stock": 15,
+   "in_stock": true,
+   "category": "accessories",
+   "category_name": "Accessories",
+   "category_icon": "plug",
+   "image": null,
+   "is_featured": true,
+   "avg_rating": 4.5,
+   "review_count": 4,
+   "description": "Tenkeyless mechanical keyboard with hot-swap switches.",
+   "created_at": "2026-12-15T19:41:39.906582+05:30",
+   "reviews": [
+    {
+     "id": 10,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.924535+05:30"
+    },
+    {
+     "id": 9,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.923631+05:30"
+    },
+    {
+     "id": 8,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.922722+05:30"
+    },
+    {
+     "id": 7,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.921918+05:30"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Ergo Mouse",
+   "slug": "keystone-ergo-mouse",
+   "brand": "Keystone",
+   "price": "899.00",
+   "mrp": "1399.00",
+   "discount_percent": 36,
+   "stock": 38,
+   "in_stock": true,
+   "category": "accessories",
+   "category_name": "Accessories",
+   "category_icon": "plug",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 4.0,
+   "review_count": 1,
+   "description": "Silent-click wireless mouse with a comfortable grip.",
+   "created_at": "2026-12-15T19:41:39.905721+05:30",
+   "reviews": [
+    {
+     "id": 11,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.925530+05:30"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Braided USB-C Cable (2m)",
+   "slug": "ampere-braided-usb-c-cable-2m",
+   "brand": "Ampere",
+   "price": "349.00",
+   "mrp": "599.00",
+   "discount_percent": 42,
+   "stock": 199,
+   "in_stock": true,
+   "category": "accessories",
+   "category_name": "Accessories",
+   "category_icon": "plug",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 4.0,
+   "review_count": 4,
+   "description": "Tough braided cable with 60W fast charging.",
+   "created_at": "2026-12-15T19:41:39.904863+05:30",
+   "reviews": [
+    {
+     "id": 15,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.929083+05:30"
+    },
+    {
+     "id": 14,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.928127+05:30"
+    },
+    {
+     "id": 13,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.927244+05:30"
+    },
+    {
+     "id": 12,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.926389+05:30"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Volt 65W GaN Charger",
+   "slug": "ampere-volt-65w-gan-charger",
+   "brand": "Ampere",
+   "price": "1799.00",
+   "mrp": "2499.00",
+   "discount_percent": 28,
+   "stock": 48,
+   "in_stock": true,
+   "category": "accessories",
+   "category_name": "Accessories",
+   "category_icon": "plug",
+   "image": null,
+   "is_featured": true,
+   "avg_rating": 5.0,
+   "review_count": 1,
+   "description": "Charges a laptop, phone and earbuds together from one small plug.",
+   "created_at": "2026-12-15T19:41:39.903783+05:30",
+   "reviews": [
+    {
+     "id": 16,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.930012+05:30"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Aroma Diffuser",
+   "slug": "hearth-aroma-diffuser",
+   "brand": "Hearth",
+   "price": "899.00",
+   "mrp": "1499.00",
+   "discount_percent": 40,
+   "stock": 0,
+   "in_stock": false,
+   "category": "home-kitchen",
+   "category_name": "Home & Kitchen",
+   "category_icon": "home",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 5.0,
+   "review_count": 2,
+   "description": "Ultrasonic diffuser with soft night light.",
+   "created_at": "2026-12-15T19:41:39.902742+05:30",
+   "reviews": [
+    {
+     "id": 18,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.931691+05:30"
+    },
+    {
+     "id": 17,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.930850+05:30"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Glow Desk Lamp",
+   "slug": "lumen-glow-desk-lamp",
+   "brand": "Lumen",
+   "price": "999.00",
+   "mrp": "1599.00",
+   "discount_percent": 38,
+   "stock": 33,
+   "in_stock": true,
+   "category": "home-kitchen",
+   "category_name": "Home & Kitchen",
+   "category_icon": "home",
+   "image": null,
+   "is_featured": true,
+   "avg_rating": 5.0,
+   "review_count": 1,
+   "description": "LED desk lamp with three colour modes and a USB charging port.",
+   "created_at": "2026-12-15T19:41:39.901769+05:30",
+   "reviews": [
+    {
+     "id": 19,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.932669+05:30"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Chef Knife Set",
+   "slug": "hearth-chef-knife-set",
+   "brand": "Hearth",
+   "price": "1299.00",
+   "mrp": "1999.00",
+   "discount_percent": 35,
+   "stock": 25,
+   "in_stock": true,
+   "category": "home-kitchen",
+   "category_name": "Home & Kitchen",
+   "category_icon": "home",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 4.0,
+   "review_count": 2,
+   "description": "Three stainless steel knives with a wooden block.",
+   "created_at": "2026-12-15T19:41:39.900455+05:30",
+   "reviews": [
+    {
+     "id": 21,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.934445+05:30"
+    },
+    {
+     "id": 20,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.933550+05:30"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Brew Steel Bottle",
+   "slug": "hearth-brew-steel-bottle",
+   "brand": "Hearth",
+   "price": "549.00",
+   "mrp": "899.00",
+   "discount_percent": 39,
+   "stock": 120,
+   "in_stock": true,
+   "category": "home-kitchen",
+   "category_name": "Home & Kitchen",
+   "category_icon": "home",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 4.5,
+   "review_count": 4,
+   "description": "1 litre insulated bottle; cold for 24 hours, hot for 12.",
+   "created_at": "2026-12-15T19:41:39.899601+05:30",
+   "reviews": [
+    {
+     "id": 25,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.937543+05:30"
+    },
+    {
+     "id": 24,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.936760+05:30"
+    },
+    {
+     "id": 23,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.936147+05:30"
+    },
+    {
+     "id": 22,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.935314+05:30"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Voyager Cabin Trolley",
+   "slug": "trailhead-voyager-cabin-trolley",
+   "brand": "Trailhead",
+   "price": "3499.00",
+   "mrp": "5499.00",
+   "discount_percent": 36,
+   "stock": 12,
+   "in_stock": true,
+   "category": "bags",
+   "category_name": "Bags",
+   "category_icon": "bag",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 4.0,
+   "review_count": 4,
+   "description": "Hard-shell 55cm cabin trolley with 360° wheels and TSA lock.",
+   "created_at": "2026-12-15T19:41:39.898697+05:30",
+   "reviews": [
+    {
+     "id": 29,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.941154+05:30"
+    },
+    {
+     "id": 28,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.940150+05:30"
+    },
+    {
+     "id": 27,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.939219+05:30"
+    },
+    {
+     "id": 26,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.938370+05:30"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Metro Sling Bag",
+   "slug": "trailhead-metro-sling-bag",
+   "brand": "Trailhead",
+   "price": "699.00",
+   "mrp": "1199.00",
+   "discount_percent": 42,
+   "stock": 70,
+   "in_stock": true,
+   "category": "bags",
+   "category_name": "Bags",
+   "category_icon": "bag",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 4.7,
+   "review_count": 3,
+   "description": "Compact sling for phone, wallet and keys.",
+   "created_at": "2026-12-15T19:41:39.897639+05:30",
+   "reviews": [
+    {
+     "id": 32,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.943658+05:30"
+    },
+    {
+     "id": 31,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.942767+05:30"
+    },
+    {
+     "id": 30,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.941925+05:30"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Terra Laptop Backpack",
+   "slug": "trailhead-terra-laptop-backpack",
+   "brand": "Trailhead",
+   "price": "1299.00",
+   "mrp": "2199.00",
+   "discount_percent": 41,
+   "stock": 44,
+   "in_stock": true,
+   "category": "bags",
+   "category_name": "Bags",
+   "category_icon": "bag",
+   "image": null,
+   "is_featured": true,
+   "avg_rating": 3.3,
+   "review_count": 3,
+   "description": "Water resistant 28L backpack with a padded 15.6 inch laptop sleeve.",
+   "created_at": "2026-12-15T19:41:39.896406+05:30",
+   "reviews": [
+    {
+     "id": 35,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.945696+05:30"
+    },
+    {
+     "id": 34,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.944914+05:30"
+    },
+    {
+     "id": 33,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.944273+05:30"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Nimbus Pro Watch",
+   "slug": "orbit-nimbus-pro-watch",
+   "brand": "Orbit",
+   "price": "6499.00",
+   "mrp": "8999.00",
+   "discount_percent": 28,
+   "stock": 3,
+   "in_stock": true,
+   "category": "wearables",
+   "category_name": "Wearables",
+   "category_icon": "watch",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 5.0,
+   "review_count": 1,
+   "description": "Bigger screen, built-in GPS and Bluetooth calling.",
+   "created_at": "2026-12-15T19:41:39.895372+05:30",
+   "reviews": [
+    {
+     "id": 36,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.946395+05:30"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Stride Fitness Band",
+   "slug": "orbit-stride-fitness-band",
+   "brand": "Orbit",
+   "price": "1499.00",
+   "mrp": "2499.00",
+   "discount_percent": 40,
+   "stock": 40,
+   "in_stock": true,
+   "category": "wearables",
+   "category_name": "Wearables",
+   "category_icon": "watch",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 3.8,
+   "review_count": 4,
+   "description": "Slim fitness band that counts steps, calories and workouts.",
+   "created_at": "2026-12-15T19:41:39.894278+05:30",
+   "reviews": [
+    {
+     "id": 40,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.949621+05:30"
+    },
+    {
+     "id": 39,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.948774+05:30"
+    },
+    {
+     "id": 38,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.947875+05:30"
+    },
+    {
+     "id": 37,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.947172+05:30"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Nimbus Smartwatch",
+   "slug": "orbit-nimbus-smartwatch",
+   "brand": "Orbit",
+   "price": "3999.00",
+   "mrp": "5999.00",
+   "discount_percent": 33,
+   "stock": 21,
+   "in_stock": true,
+   "category": "wearables",
+   "category_name": "Wearables",
+   "category_icon": "watch",
+   "image": null,
+   "is_featured": true,
+   "avg_rating": 4.3,
+   "review_count": 3,
+   "description": "AMOLED smartwatch with heart-rate, SpO2, sleep tracking and 7 day battery.",
+   "created_at": "2026-12-15T19:41:39.893075+05:30",
+   "reviews": [
+    {
+     "id": 43,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.960567+05:30"
+    },
+    {
+     "id": 42,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.959743+05:30"
+    },
+    {
+     "id": 41,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.950451+05:30"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Studio Neckband",
+   "slug": "decibel-studio-neckband",
+   "brand": "Decibel",
+   "price": "799.00",
+   "mrp": "1299.00",
+   "discount_percent": 38,
+   "stock": 60,
+   "in_stock": true,
+   "category": "audio",
+   "category_name": "Audio",
+   "category_icon": "audio",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 3.2,
+   "review_count": 4,
+   "description": "Light neckband earphones with magnetic buds and clear calls.",
+   "created_at": "2026-12-15T19:41:39.891791+05:30",
+   "reviews": [
+    {
+     "id": 47,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.963687+05:30"
+    },
+    {
+     "id": 46,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Meera S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.962767+05:30"
+    },
+    {
+     "id": 45,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.961904+05:30"
+    },
+    {
+     "id": 44,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.961292+05:30"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Boom Mini Speaker",
+   "slug": "decibel-boom-mini-speaker",
+   "brand": "Decibel",
+   "price": "1199.00",
+   "mrp": "1799.00",
+   "discount_percent": 33,
+   "stock": 4,
+   "in_stock": true,
+   "category": "audio",
+   "category_name": "Audio",
+   "category_icon": "audio",
+   "image": null,
+   "is_featured": false,
+   "avg_rating": 3.0,
+   "review_count": 1,
+   "description": "Palm-sized waterproof speaker with punchy bass and 12 hour playtime.",
+   "created_at": "2026-12-15T19:41:39.890457+05:30",
+   "reviews": [
+    {
+     "id": 48,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.964398+05:30"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Pulse ANC Earbuds",
+   "slug": "sonique-pulse-anc-earbuds",
+   "brand": "Sonique",
+   "price": "1899.00",
+   "mrp": "2999.00",
+   "discount_percent": 37,
+   "stock": 52,
+   "in_stock": true,
+   "category": "audio",
+   "category_name": "Audio",
+   "category_icon": "audio",
+   "image": null,
+   "is_featured": true,
+   "avg_rating": 4.2,
+   "review_count": 4,
+   "description": "Active noise cancelling earbuds with a pocket charging case and quick pairing.",
+   "created_at": "2026-12-15T19:41:39.889251+05:30",
+   "reviews": [
+    {
+     "id": 52,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.968214+05:30"
+    },
+    {
+     "id": 51,
+     "rating": 3,
+     "title": "Okay",
+     "body": "Decent, but I expected a little more for the price.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.967300+05:30"
+    },
+    {
+     "id": 50,
+     "rating": 5,
+     "title": "Loved it",
+     "body": "Using it daily, no complaints so far.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.966319+05:30"
+    },
+    {
+     "id": 49,
+     "rating": 4,
+     "title": "Nice",
+     "body": "Looks premium. Battery life is as promised.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.965396+05:30"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Aurora Wireless Headphones",
+   "slug": "sonique-aurora-wireless-headphones",
+   "brand": "Sonique",
+   "price": "2499.00",
+   "mrp": "3999.00",
+   "discount_percent": 38,
+   "stock": 33,
+   "in_stock": true,
+   "category": "audio",
+   "category_name": "Audio",
+   "category_icon": "audio",
+   "image": null,
+   "is_featured": true,
+   "avg_rating": 4.2,
+   "review_count": 4,
+   "description": "Over-ear Bluetooth 5.3 headphones with 40 hour battery and soft memory-foam cushions.",
+   "created_at": "2026-12-15T19:41:39.887684+05:30",
+   "reviews": [
+    {
+     "id": 56,
+     "rating": 5,
+     "title": "Worth every rupee",
+     "body": "Build quality is great and delivery was quick.",
+     "author": "Kabir S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.971720+05:30"
+    },
+    {
+     "id": 55,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Aarav S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.970914+05:30"
+    },
+    {
+     "id": 54,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Rohan S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.970112+05:30"
+    },
+    {
+     "id": 53,
+     "rating": 4,
+     "title": "Good value",
+     "body": "Does what it says. Packaging could be better.",
+     "author": "Diya S",
+     "verified_purchase": true,
+     "created_at": "2026-12-15T19:41:39.969257+05:30"
+    }
+   ]
+  }
+ ],
+ "coupons": [
+  {
+   "code": "WELCOME10",
+   "description": "10% off your order, up to ₹300",
+   "kind": "percent",
+   "value": "10.00",
+   "max_discount": "300.00",
+   "min_order": "0.00",
+   "one_per_user": true,
+   "valid_until": null
+  },
+  {
+   "code": "FLAT200",
+   "description": "₹200 off on orders above ₹1,999",
+   "kind": "flat",
+   "value": "200.00",
+   "max_discount": null,
+   "min_order": "1999.00",
+   "one_per_user": true,
+   "valid_until": null
+  }
+ ],
+ "users": [
+  {
+   "password": "Demo@12345",
+   "user": {
+    "id": 2,
+    "email": "demo@shopflow.local",
+    "first_name": "Demo",
+    "last_name": "Customer",
+    "phone": "9876543210",
+    "is_staff": false,
+    "date_joined": "2026-12-15T19:41:39.603850+05:30"
+   },
+   "addresses": [
+    {
+     "id": 1,
+     "full_name": "Demo Customer",
+     "phone": "9876543210",
+     "line1": "12, Civil Lines",
+     "line2": "Near Clock Tower",
+     "city": "Agra",
+     "state": "Uttar Pradesh",
+     "pincode": "282002",
+     "is_default": true,
+     "created_at": "2026-12-15T19:41:39.878842+05:30"
+    }
+   ],
+   "wishlist": [],
+   "orders": [
+    {
+     "number": "SF261215FDE189",
+     "status": "shipped",
+     "status_label": "Shipped",
+     "payment_method": "demo_online",
+     "payment_method_label": "Online (demo, no real money)",
+     "payment_status": "paid",
+     "payment_reference": "DEMO-6F3521E4",
+     "ship_name": "Demo Customer",
+     "ship_phone": "9876543210",
+     "ship_address": "12, Civil Lines\nNear Clock Tower\nAgra, Uttar Pradesh",
+     "ship_city": "Agra",
+     "ship_pincode": "282002",
+     "subtotal": "1299.00",
+     "discount": "0.00",
+     "delivery_fee": "0.00",
+     "total": "1299.00",
+     "coupon_code": "",
+     "note": "",
+     "items": [
+      {
+       "id": 3,
+       "product_name": "Terra Laptop Backpack",
+       "product_slug": "trailhead-terra-laptop-backpack",
+       "unit_price": "1299.00",
+       "quantity": 1,
+       "line_total": "1299.00"
+      }
+     ],
+     "events": [
+      {
+       "status": "pending",
+       "label": "Waiting for payment",
+       "note": "Order placed. Waiting for payment.",
+       "created_at": "2026-12-15T19:41:39.990588+05:30"
+      },
+      {
+       "status": "confirmed",
+       "label": "Confirmed",
+       "note": "Demo payment received (DEMO-6F3521E4).",
+       "created_at": "2026-12-15T19:41:39.992572+05:30"
+      },
+      {
+       "status": "packed",
+       "label": "Packed",
+       "note": "Packed",
+       "created_at": "2026-12-15T19:41:39.993873+05:30"
+      },
+      {
+       "status": "shipped",
+       "label": "Shipped",
+       "note": "Shipped",
+       "created_at": "2026-12-15T19:41:39.994711+05:30"
+      }
+     ],
+     "can_cancel": false,
+     "customer": "demo@shopflow.local",
+     "created_at": "2026-12-15T19:41:39.989394+05:30",
+     "updated_at": "2026-12-15T19:41:39.994489+05:30"
+    },
+    {
+     "number": "SF2612152E97A5",
+     "status": "delivered",
+     "status_label": "Delivered",
+     "payment_method": "cod",
+     "payment_method_label": "Cash on delivery",
+     "payment_status": "paid",
+     "payment_reference": "COD-COLLECTED",
+     "ship_name": "Demo Customer",
+     "ship_phone": "9876543210",
+     "ship_address": "12, Civil Lines\nNear Clock Tower\nAgra, Uttar Pradesh",
+     "ship_city": "Agra",
+     "ship_pincode": "282002",
+     "subtotal": "2848.00",
+     "discount": "0.00",
+     "delivery_fee": "0.00",
+     "total": "2848.00",
+     "coupon_code": "",
+     "note": "",
+     "items": [
+      {
+       "id": 1,
+       "product_name": "Aurora Wireless Headphones",
+       "product_slug": "sonique-aurora-wireless-headphones",
+       "unit_price": "2499.00",
+       "quantity": 1,
+       "line_total": "2499.00"
+      },
+      {
+       "id": 2,
+       "product_name": "Braided USB-C Cable (2m)",
+       "product_slug": "ampere-braided-usb-c-cable-2m",
+       "unit_price": "349.00",
+       "quantity": 1,
+       "line_total": "349.00"
+      }
+     ],
+     "events": [
+      {
+       "status": "confirmed",
+       "label": "Confirmed",
+       "note": "Order placed. Pay cash when it arrives.",
+       "created_at": "2026-12-15T19:41:39.981750+05:30"
+      },
+      {
+       "status": "packed",
+       "label": "Packed",
+       "note": "Packed",
+       "created_at": "2026-12-15T19:41:39.984399+05:30"
+      },
+      {
+       "status": "shipped",
+       "label": "Shipped",
+       "note": "Shipped",
+       "created_at": "2026-12-15T19:41:39.985521+05:30"
+      },
+      {
+       "status": "delivered",
+       "label": "Delivered",
+       "note": "Delivered",
+       "created_at": "2026-12-15T19:41:39.986469+05:30"
+      }
+     ],
+     "can_cancel": false,
+     "customer": "demo@shopflow.local",
+     "created_at": "2026-12-15T19:41:39.980084+05:30",
+     "updated_at": "2026-12-15T19:41:39.986184+05:30"
+    }
+   ]
+  },
+  {
+   "password": "Admin@12345",
+   "user": {
+    "id": 1,
+    "email": "admin@shopflow.local",
+    "first_name": "Shop",
+    "last_name": "Admin",
+    "phone": "",
+    "is_staff": true,
+    "date_joined": "2026-12-15T19:41:39.360927+05:30"
+   },
+   "addresses": [],
+   "wishlist": [],
+   "orders": []
+  }
+ ],
+ "other_orders": []
+}
