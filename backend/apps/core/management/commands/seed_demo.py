@@ -79,14 +79,20 @@ class Command(BaseCommand):
             admin.set_password("Admin@12345")
             admin.save()
         demo, created = User.objects.get_or_create(
-            email="demo@shopflow.local", defaults={"username": "demo@shopflow.local", "first_name": "Demo", "last_name": "Customer", "phone": "9876543210"}
+            email="demo@shopflow.local", defaults={"username": "demo@shopflow.local", "first_name": "Ayush", "last_name": "", "phone": "9876543210"}
         )
         if created:
             demo.set_password("Demo@12345")
             demo.save()
+        elif demo.first_name == "Demo":
+            # Older databases named the demo customer "Demo Customer"; show it as Ayush now.
+            demo.first_name, demo.last_name = "Ayush", ""
+            demo.save(update_fields=["first_name", "last_name"])
+            demo.addresses.filter(full_name="Demo Customer").update(full_name="Ayush")
+            Order.objects.filter(user=demo, ship_name="Demo Customer").update(ship_name="Ayush")
         if not demo.addresses.exists():
             Address.objects.create(
-                user=demo, full_name="Demo Customer", phone="9876543210", line1="12, Civil Lines", line2="Near Clock Tower",
+                user=demo, full_name="Ayush", phone="9876543210", line1="12, Civil Lines", line2="Near Clock Tower",
                 city="Agra", state="Uttar Pradesh", pincode="282002", is_default=True,
             )
 

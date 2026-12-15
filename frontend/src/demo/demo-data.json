@@ -1073,8 +1073,8 @@
    "user": {
     "id": 2,
     "email": "demo@shopflow.local",
-    "first_name": "Demo",
-    "last_name": "Customer",
+    "first_name": "Ayush",
+    "last_name": "",
     "phone": "9876543210",
     "is_staff": false,
     "date_joined": "2026-12-15T19:41:39.603850+05:30"
@@ -1082,7 +1082,7 @@
    "addresses": [
     {
      "id": 1,
-     "full_name": "Demo Customer",
+     "full_name": "Ayush",
      "phone": "9876543210",
      "line1": "12, Civil Lines",
      "line2": "Near Clock Tower",
@@ -1103,7 +1103,7 @@
      "payment_method_label": "Online (demo, no real money)",
      "payment_status": "paid",
      "payment_reference": "DEMO-6F3521E4",
-     "ship_name": "Demo Customer",
+     "ship_name": "Ayush",
      "ship_phone": "9876543210",
      "ship_address": "12, Civil Lines\nNear Clock Tower\nAgra, Uttar Pradesh",
      "ship_city": "Agra",
@@ -1163,7 +1163,7 @@
      "payment_method_label": "Cash on delivery",
      "payment_status": "paid",
      "payment_reference": "COD-COLLECTED",
-     "ship_name": "Demo Customer",
+     "ship_name": "Ayush",
      "ship_phone": "9876543210",
      "ship_address": "12, Civil Lines\nNear Clock Tower\nAgra, Uttar Pradesh",
      "ship_city": "Agra",
